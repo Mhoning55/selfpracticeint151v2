@@ -1,0 +1,6 @@
+ส่วนแรกตรวจสอบชนิดของโหนดแรกในเอกสาร (document.firstChild.nodeType) ถ้าเป็นชนิด 1 (HTML element node) 
+จะแสดงข้อความ “Hello, HTML node” แต่ถ้าไม่ใช่จะแสดง “Hello, any node”
+
+ส่วนที่สองสร้าง <p> element หลายตัวแล้วเพิ่มเข้าไปใน <div id="demo"> โดยมีการตั้ง attribute "format" เป็น "italic" 
+และเพิ่มข้อความโดยใช้ innerHTML, innerText และ textContent ซึ่ง innerHTML จะตีความแท็ก HTML ทำให้ข้อความเอียง 
+ส่วน innerText และ textContent จะแสดง <i> เป็นข้อความธรรมดา สุดท้าย append ทุก <p> ลงใน div เพื่อแสดงผลบนหน้าเว็บ
